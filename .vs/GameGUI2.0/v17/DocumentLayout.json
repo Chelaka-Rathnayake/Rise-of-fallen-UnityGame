@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Game After fire things\\GameGUI2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|e:\\game after fire things\\gamegui2.0\\assets\\scripts\\gameovermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameovermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|e:\\game after fire things\\gamegui2.0\\assets\\scripts\\player scripta\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player scripta\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|e:\\game after fire things\\gamegui2.0\\assets\\scripts\\player scripta\\playermotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player scripta\\playermotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|e:\\game after fire things\\gamegui2.0\\assets\\scripts\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143A13CB-9129-412B-EFF9-C9549AF99507}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerMotor.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "ToolTip": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "RelativeToolTip": "Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T06:30:17.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerHealth.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "ToolTip": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "RelativeToolTip": "Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T06:20:19.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnemyHealth.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\EnemyHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\EnemyHealth.cs",
+              "ToolTip": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\EnemyHealth.cs",
+              "RelativeToolTip": "Assets\\scripts\\EnemyHealth.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T06:18:57.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameOverManager.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\GameOverManager.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\GameOverManager.cs",
+              "ToolTip": "E:\\Game After fire things\\GameGUI2.0\\Assets\\scripts\\GameOverManager.cs",
+              "RelativeToolTip": "Assets\\scripts\\GameOverManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T06:00:07.26Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

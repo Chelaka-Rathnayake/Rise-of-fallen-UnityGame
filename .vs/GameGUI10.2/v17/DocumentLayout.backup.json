@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|e:\\game after fire things\\final witoutdatabase\\10.2\\gamegui10.2\\assets\\scripts\\player scripta\\playermotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player scripta\\playermotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|e:\\game after fire things\\final witoutdatabase\\10.2\\gamegui10.2\\assets\\scripts\\player scripta\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player scripta\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\assets\\scripts\\gunshooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gunshooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\assets\\scripts\\menuandbuttonsoundeffects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\menuandbuttonsoundeffects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|e:\\game after fire things\\final witoutdatabase\\10.2\\gamegui10.2\\assets\\scripts\\cursortoggle1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cursortoggle1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\assets\\scripts\\zombieai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\zombieai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|e:\\game after fire things\\final witoutdatabase\\10.2\\gamegui10.2\\assets\\scripts\\player scripta\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player scripta\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\assets\\scripts\\zombiesound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDBC459-C9C3-02E1-1CA3-6B1B0B6F2E57}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\zombiesound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "playerlook.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\player scripta\\playerlook.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\player scripta\\playerlook.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\player scripta\\playerlook.cs",
+              "RelativeToolTip": "Assets\\scripts\\player scripta\\playerlook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T07:57:33.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerMotor.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "RelativeToolTip": "Assets\\scripts\\player scripta\\PlayerMotor.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T07:55:46.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerHealth.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "RelativeToolTip": "Assets\\scripts\\player scripta\\PlayerHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T07:55:29.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GunShooting.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\GunShooting.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\GunShooting.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\GunShooting.cs",
+              "RelativeToolTip": "Assets\\scripts\\GunShooting.cs",
+              "ViewState": "AgIAABIAAACAmZmZmZkdwCYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T03:43:23.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuAndButtonSoundEffects.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\MenuAndButtonSoundEffects.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\MenuAndButtonSoundEffects.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\MenuAndButtonSoundEffects.cs",
+              "RelativeToolTip": "Assets\\scripts\\MenuAndButtonSoundEffects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T03:40:17.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CursorToggle1.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\CursorToggle1.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\CursorToggle1.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\CursorToggle1.cs",
+              "RelativeToolTip": "Assets\\scripts\\CursorToggle1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T03:39:18.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ZombieAI.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\ZombieAI.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\ZombieAI.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\ZombieAI.cs",
+              "RelativeToolTip": "Assets\\scripts\\ZombieAI.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwDIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T03:37:10.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ZombieSound.cs",
+              "DocumentMoniker": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\ZombieSound.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\ZombieSound.cs",
+              "ToolTip": "E:\\Game After fire things\\Final witoutdatabase\\10.2\\GameGUI10.2\\Assets\\scripts\\ZombieSound.cs",
+              "RelativeToolTip": "Assets\\scripts\\ZombieSound.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T03:36:50.918Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
